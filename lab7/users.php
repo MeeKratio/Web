@@ -38,7 +38,7 @@ use App\Classes\SuperUser;
 
 	<h2>Пользователи (User)</h2>
 	<?php
-	$user1 = new User('Александр', 'alex', 'secret123');
+	$user1 = new User('Кирилл', 'kirill_228', 'secret123');
 	$user2 = new User('Иван', 'ivan_p', 'ivanPass1');
 	$user3 = new User('Елена', 'elena_w', 'qweRty987');
 
