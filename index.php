@@ -9,7 +9,7 @@ declare(strict_types=1);
 	<title>Лабораторные работы</title>
 	<style>
 		body {
-			background-color: #fff0f5;
+			background-color:#f0f7ff;
 		}
 	</style>
 </head>
