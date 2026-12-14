@@ -6,7 +6,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 	$body = trim(strip_tags((string)($_POST['body'] ?? '')));
 
 	if ($subject !== '' && $body !== '') {
-		$to = 'karutin73@gmail.com';
+		$to = 'pixelmeerkat@gmail.com';
 		$headers = [
 			'From' => 'admin@center.ogu',
 			'Reply-To' => 'admin@center.ogu',
